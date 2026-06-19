@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cadence//PMO Workspace Demo//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:demo-cedar-flats-weekly@cadence.example
+DTSTAMP:20260615T120000Z
+DTSTART:20260619T160000Z
+DTEND:20260619T170000Z
+SUMMARY:Cedar Flats Solar — Weekly Coordination
+DESCRIPTION:Sample agenda export from the Cadence demo. In the full app this is generated server-side.
+LOCATION:Microsoft Teams
+END:VEVENT
+END:VCALENDAR

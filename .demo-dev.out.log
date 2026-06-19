@@ -1,0 +1,51 @@
+
+> pmo360-frontend@1.0.0 dev:demo
+> vite --mode demo --base / --port 5178 --host 127.0.0.1
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m293[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5178[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m1:25:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/home/CalendarCard.tsx, /src/styles/index.css[22m
+[2m1:26:06 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/auth/msalConfig.ts[22m
+[2m1:31:41 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/demo/adapter.ts[22m
+[2m1:32:03 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/DiscussionPointsEditor.tsx[22m
+[2m1:32:08 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/NewPortfolioDialog.tsx, /src/styles/index.css[22m
+[2m1:32:09 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/TemplateModals.tsx[22m
+[2m1:32:10 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Timeline.tsx, /src/styles/index.css[22m
+[2m1:32:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/ManageTeamDialog.tsx, /src/styles/index.css[22m
+[2m1:32:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/home/CalendarCard.tsx, /src/styles/index.css[22m
+[2m1:32:25 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/home/CalendarCard.tsx, /src/styles/index.css[22m
+[2m1:32:27 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/home/PlannerCard.tsx, /src/styles/index.css[22m
+[2m1:32:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/styles/index.css[22m
+[2m1:32:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/index.css[22m
+[2m1:32:42 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/api.ts[22m
+[2m1:32:44 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/api.ts[22m
+[2m1:32:45 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/api.ts[22m
+[2m1:32:46 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m1:32:46 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/api.ts[22m
+[2m1:32:48 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/auth/msalConfig.ts[22m
+[2m1:32:49 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/auth/msalConfig.ts[22m
+[2m1:32:51 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/auth/msalConfig.ts[22m
+[2m1:32:52 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/auth/msalConfig.ts[22m
+[2m1:33:06 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/types.ts[22m
+[2m1:33:08 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/types.ts[22m
+[2m1:33:10 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/index.css, /src/components/DirectoryBrowser.tsx, /src/components/home/PlannerCard.tsx, /src/components/home/CalendarCard.tsx[22m
+[2m1:33:11 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/index.css, /src/components/DirectoryBrowser.tsx, /src/components/home/PlannerCard.tsx, /src/components/home/CalendarCard.tsx[22m
+[2m1:33:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.tsx, /src/styles/index.css[22m
+[2m1:33:16 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/UpdatedByLine.tsx[22m
+[2m1:33:18 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/lib/state.tsx, /src/styles/index.css[22m
+[2m1:33:18 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/lib/state.tsx[22m Could not Fast Refresh ("useApp" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m1:33:18 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/state.tsx[22m
+[2m1:33:19 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/actions/OwnerPicker.tsx[22m
+[2m1:33:41 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/types.ts[22m
+[2m1:33:45 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/agenda/SendAgendaDialog.tsx[22m
+[2m1:33:50 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/agenda/SendAgendaDialog.tsx[22m
+[2m1:33:55 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/agenda/SendAgendaDialog.tsx[22m
+[2m1:34:05 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/agenda/SendAgendaDialog.tsx[22m
+[2m1:34:37 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/DirectoryBrowser.tsx, /src/styles/index.css[22m
+[2m1:34:46 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/DirectoryBrowser.tsx, /src/styles/index.css[22m
+[2m1:34:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/DirectoryBrowser.tsx, /src/styles/index.css[22m
+[2m1:34:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/DirectoryBrowser.tsx, /src/styles/index.css[22m
+[2m1:35:11 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/subprojects.ts[22m

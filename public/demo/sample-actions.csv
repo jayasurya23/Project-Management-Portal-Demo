@@ -1,0 +1,10 @@
+Project,Action,Owner,Due Date,Status
+Cedar Flats Solar,Produce cost comparison for gen-tie routes A vs B,Priya Nair,2026-06-19,Open
+Cedar Flats Solar,Update collector feeder schedule to 8 feeders,Jordan Lee,2026-06-17,Pending
+Cedar Flats Solar,Add line differential relays to P&C one-line,Jordan Lee,2026-06-21,Open
+Birch Hollow Storage,Request pad elevation survey for east parcel,Sam Rivera,2026-06-17,Open
+Ridgeline 230kV Interconnect,Begin relay coordination study,Jordan Lee,2026-06-02,Open
+Granite Ridge BESS,Rerun soil resistivity test at substation pad,Sam Rivera,2026-06-13,Open
+Marigold PV Cluster,Issue shared POI single-line diagram,Priya Nair,2026-06-16,Open
+
+This is a sample export from the Cadence demo. In the full app, CSV is generated server-side from live data.
