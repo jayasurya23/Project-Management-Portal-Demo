@@ -9,6 +9,7 @@ import DeletePortfolioDialog from "@/components/admin/DeletePortfolioDialog";
 import ManageTeamDialog from "@/components/admin/ManageTeamDialog";
 import { listProjectMembers } from "@/lib/api";
 import type { ProjectMember } from "@/lib/types";
+import { DEMO } from "@/demo/flag";
 import CommandPalette from "./CommandPalette";
 
 interface NavItem {
@@ -794,11 +795,34 @@ function Footer() {
   const { settings } = useApp();
   return (
     <footer className="border-t border-slate-200 bg-white py-4 mt-auto">
-      <div className="max-w-screen-2xl mx-auto px-6 md:px-10 text-xs text-slate-500 flex justify-between">
+      <div className="max-w-screen-2xl mx-auto px-6 md:px-10 text-xs text-slate-500 flex items-center justify-between gap-3">
         <span>
           {settings?.app.title || "Cadence"} · {settings?.app.tool_name || "PMO Workspace"}
         </span>
-        <span className="hidden md:inline">© {new Date().getFullYear()}</span>
+        <div className="flex items-center gap-3">
+          {DEMO && (
+            <span className="inline-flex items-center gap-2">
+              <span className="rounded-full bg-brand-red/10 text-brand-red font-medium px-2 py-0.5">
+                Interactive demo · mock data
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  // Lazy-load the demo store so this never bloats normal builds.
+                  void import("@/demo/store").then((m) => {
+                    m.resetDB();
+                    window.location.reload();
+                  });
+                }}
+                className="underline hover:text-slate-700"
+                title="Wipe your changes and restore the seeded demo data"
+              >
+                Reset demo data
+              </button>
+            </span>
+          )}
+          <span className="hidden md:inline">© {new Date().getFullYear()}</span>
+        </div>
       </div>
     </footer>
   );
